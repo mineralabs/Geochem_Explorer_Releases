@@ -1,11 +1,11 @@
 {
-  "version": "0.3.6",
-  "installer": "GeoChem Explorer_0.3.6_x64-setup.exe",
-  "publishedAt": "2026-11-14",
-  "notes": "A guided setup checks a new project's files step by step before the first load, and lithology can come from several files. Projects can work in US customary units throughout. The Model Builder handles oxidation zones and mineral types, sets reach and classification from holes it has not seen, estimates by-products and stress-tests each decision. GIS layers take map-sheet patterns and colour files, Geosoft grids load directly, and files can be dragged in from Explorer or Finder.",
+  "version": "0.3.7",
+  "installer": "GeoChem Explorer_0.3.7_x64-setup.exe",
+  "publishedAt": "2026-11-25",
+  "notes": "Market Watch builds projects from company drilling releases, and historical drilling comes in from NSW, WA and SA government reports. The AI Assistant can run on your own Claude or ChatGPT plan, helps with setup, and works through rock type from the chemistry. The scatter gains spider plots, value groups and a logging check. Block models and drillhole layers get interactive visibility, and azimuths are turned from the north they were measured from.",
   "mandatory": false,
-  "windowsInstaller": "GeoChem Explorer_0.3.6_x64-setup.exe",
-  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.6/GeoChem.Explorer_0.3.6_x64-setup.exe",
-  "macosInstaller": "GeoChem Explorer_0.3.6_aarch64.dmg",
-  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.6/GeoChem.Explorer_0.3.6_aarch64.dmg"
+  "windowsInstaller": "GeoChem Explorer_0.3.7_x64-setup.exe",
+  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.7/GeoChem.Explorer_0.3.7_x64-setup.exe",
+  "macosInstaller": "GeoChem Explorer_0.3.7_aarch64.dmg",
+  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.7/GeoChem.Explorer_0.3.7_aarch64.dmg"
 }

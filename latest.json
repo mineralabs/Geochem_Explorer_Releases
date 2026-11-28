@@ -1,11 +1,11 @@
 {
-  "version": "0.3.7",
-  "installer": "GeoChem Explorer_0.3.7_x64-setup.exe",
-  "publishedAt": "2026-11-25",
-  "notes": "Market Watch builds projects from company drilling releases, and historical drilling comes in from NSW, WA and SA government reports. The AI Assistant can run on your own Claude or ChatGPT plan, helps with setup, and works through rock type from the chemistry. The scatter gains spider plots, value groups and a logging check. Block models and drillhole layers get interactive visibility, and azimuths are turned from the north they were measured from.",
+  "version": "0.3.8",
+  "installer": "GeoChem Explorer_0.3.8_x64-setup.exe",
+  "publishedAt": "2026-11-29",
+  "notes": "More than 220 problems found in a review of the whole app are fixed, many of which gave wrong numbers without a warning. A block model can carry several grades with metal equivalents worked out from them. Pit shells draw one colour each and export as nested floors, and the Range Filter can count only what lies inside a pit shell or wireframe. The AI Assistant shows its plan before building, has its work reviewed, searches earlier conversations and keeps project notes.",
   "mandatory": false,
-  "windowsInstaller": "GeoChem Explorer_0.3.7_x64-setup.exe",
-  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.7/GeoChem.Explorer_0.3.7_x64-setup.exe",
-  "macosInstaller": "GeoChem Explorer_0.3.7_aarch64.dmg",
-  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.7/GeoChem.Explorer_0.3.7_aarch64.dmg"
+  "windowsInstaller": "GeoChem Explorer_0.3.8_x64-setup.exe",
+  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.8/GeoChem.Explorer_0.3.8_x64-setup.exe",
+  "macosInstaller": "GeoChem Explorer_0.3.8_aarch64.dmg",
+  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.8/GeoChem.Explorer_0.3.8_aarch64.dmg"
 }

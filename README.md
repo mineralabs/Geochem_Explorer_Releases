@@ -4,14 +4,20 @@ Public release downloads for GeoChem Explorer, a desktop app for visualising and
 
 This repository is used for installers, user guides, and release notes. The application source code is not distributed from this repository.
 
-## Latest Release
+## Download
 
-Version: `0.2.6`
+Installers are on the [latest release page](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/latest):
 
-- [Download for Windows x64](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/latest/download/GeoChem%20Explorer_0.2.6_x64-setup.exe)
+- Windows (64-bit): the file ending `_x64-setup.exe`
+- Mac (Apple silicon): the file ending `_aarch64.dmg`
+
+Guides and sample data:
+
+- [User Guide (PDF)](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/latest/download/GeoChem.Explorer.User.Guide.pdf)
+- [Install Quick Start (PDF)](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/latest/download/GeoChem.Explorer.Install.Quick.Start.pdf)
 - [Chalice 2020 Discovery Julimar sample project](./Chalice%202020%20Discovery%20Julimar.zip)
-- [User Guide](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.2.6/USER_GUIDE.md)
-- [Install Quick Start](https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.2.6/INSTALL_QUICK_START.md)
+
+The app checks for updates when it starts, and `Check for Updates` on the `Project` tab checks on demand.
 
 ## Licence
 

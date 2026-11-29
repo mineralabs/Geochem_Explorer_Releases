@@ -17,6 +17,8 @@ Version: `0.2.6`
 
 GeoChem Explorer is currently free to use during its preview/beta testing period.
 
-It is not open-source software. Redistribution, resale, modification, reverse engineering, repackaging, or commercial hosting of the installers is not permitted without written permission from Mineralabs.
+It is not open-source software. Redistribution, resale, modification, reverse engineering, repackaging, or commercial hosting of the installers is not permitted without written permission from Mineralabs. Nor is connecting GeoChem Explorer to a commercial product or service offered to others, including through its AI connection, MCP server or local endpoints. Connecting your own AI assistant or scripts for your own use is fine.
+
+The terms are governed by the laws of Queensland, Australia.
 
 See [`LICENCE.md`](./LICENCE.md) for full terms.

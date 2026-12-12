@@ -1,11 +1,11 @@
 {
-  "version": "0.3.8",
-  "installer": "GeoChem Explorer_0.3.8_x64-setup.exe",
-  "publishedAt": "2026-11-29",
-  "notes": "More than 220 problems found in a review of the whole app are fixed, many of which gave wrong numbers without a warning. A block model can carry several grades with metal equivalents worked out from them. Pit shells draw one colour each and export as nested floors, and the Range Filter can count only what lies inside a pit shell or wireframe. The AI Assistant shows its plan before building, has its work reviewed, searches earlier conversations and keeps project notes.",
+  "version": "0.3.9",
+  "installer": "GeoChem Explorer_0.3.9_x64-setup.exe",
+  "publishedAt": "2026-12-13",
+  "notes": "Add-ins: tools the AI Assistant writes that then run from the ribbon with no AI call, with five built in. Sketch Geology is new: draw a geological history on a block and watch the beds fold, fault and wear down. The workspace is laid out for a laptop screen, with a new start screen and a Help tab holding the user guide. Labels share one style and a placement grid, point sets colour and size by value, lith codes gather into groups, and Data Health is easier to review in historical projects.",
   "mandatory": false,
-  "windowsInstaller": "GeoChem Explorer_0.3.8_x64-setup.exe",
-  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.8/GeoChem.Explorer_0.3.8_x64-setup.exe",
-  "macosInstaller": "GeoChem Explorer_0.3.8_aarch64.dmg",
-  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.8/GeoChem.Explorer_0.3.8_aarch64.dmg"
+  "windowsInstaller": "GeoChem Explorer_0.3.9_x64-setup.exe",
+  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.9/GeoChem.Explorer_0.3.9_x64-setup.exe",
+  "macosInstaller": "GeoChem Explorer_0.3.9_aarch64.dmg",
+  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.9/GeoChem.Explorer_0.3.9_aarch64.dmg"
 }

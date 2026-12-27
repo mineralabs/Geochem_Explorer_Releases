@@ -1,11 +1,11 @@
 {
-  "version": "0.3.9",
-  "installer": "GeoChem Explorer_0.3.9_x64-setup.exe",
-  "publishedAt": "2026-12-13",
-  "notes": "Add-ins: tools the AI Assistant writes that then run from the ribbon with no AI call, with five built in. Sketch Geology is new: draw a geological history on a block and watch the beds fold, fault and wear down. The workspace is laid out for a laptop screen, with a new start screen and a Help tab holding the user guide. Labels share one style and a placement grid, point sets colour and size by value, lith codes gather into groups, and Data Health is easier to review in historical projects.",
+  "version": "0.4.0",
+  "installer": "GeoChem Explorer_0.4.0_x64-setup.exe",
+  "publishedAt": "2026-12-27",
+  "notes": "A drillhole database can feed a project, and each update shows what changed in every hole before it goes in. The section can sit beside the plan or in its own window. Flybys of the 3D view save as video, and the view can be shared as a web page. Themes restyle the whole app, and lithology codes can carry standard rock patterns. Field stations and soils make a map of rock units, or predict one from geophysics, with a score for how far to trust it. Government records reach eight more states and provinces. Geology Sketch sets and marks teaching exercises.",
   "mandatory": false,
-  "windowsInstaller": "GeoChem Explorer_0.3.9_x64-setup.exe",
-  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.9/GeoChem.Explorer_0.3.9_x64-setup.exe",
-  "macosInstaller": "GeoChem Explorer_0.3.9_aarch64.dmg",
-  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.3.9/GeoChem.Explorer_0.3.9_aarch64.dmg"
+  "windowsInstaller": "GeoChem Explorer_0.4.0_x64-setup.exe",
+  "windowsInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.4.0/GeoChem.Explorer_0.4.0_x64-setup.exe",
+  "macosInstaller": "GeoChem Explorer_0.4.0_aarch64.dmg",
+  "macosInstallerPath": "https://github.com/mineralabs/Geochem_Explorer_Releases/releases/download/v0.4.0/GeoChem.Explorer_0.4.0_aarch64.dmg"
 }
